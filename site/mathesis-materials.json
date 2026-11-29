@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "nath2021-commuting-cn-conjecture2",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/nath2021-commuting-cn-conjecture2",
-  "site_url": "https://papers.trureturing.org/nath2021-commuting-cn-conjecture2/",
   "doi": "10.5281/zenodo.24398996",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/nath2021-commuting-cn-conjecture2",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/nath2021-commuting-cn-conjecture2/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "nath2021-commuting-cn-conjecture2"
 }
