@@ -1,0 +1,283 @@
+    Proofs of Nath–Fasfous–Das–Shang’s commuting and surface
+     conjectures, and a sharp form of Tak–Dutta–Nath’s clique
+                              theorem
+                        Haobo Ma                             Wenlin Zhang
+               ChronoAI Pte Ltd, Singapore           National University of Singapore
+                                                      ChronoAI Pte Ltd, Singapore
+
+                                       17 November 2026
+
+
+                                             Abstract
+         For Nath–Fasfous–Das–Shang’s Conjectures 1–3 (Symmetry 13 (2021), 1651, Section 4,
+     p. 11), we prove the surface and commuting-graph statements and give an alternative proof
+     with exact equality cases for Tak–Dutta–Nath’s prior clique result (arXiv:2605.22160v1
+     (2026), Theorem 5.4, pp. 14–15). Every planar or toroidal graph is non-CN-hyperenergetic.
+     For every ﬁnite nonabelian group, its noncentral commuting graph satisﬁes ECN ≤ n(n −
+     z − 2) < 2(n − 1)(n − 2), where n counts noncentral elements and z counts central elements;
+     the same bound holds for every ﬁnite noncommutative ring, without an identity assumption.
+     The group argument combines the published estimate ECN ≤ 4m with a proper-centralizer
+     count. A neighborhood-clique decomposition proves the surface statement. For a union of
+     cliques, equality with the complete-graph benchmark occurs exactly for one clique or two
+     isolated vertices.
+
+
+1    The question and the spectral bounds
+Nath, Fasfous, Das and Shang [1] conjectured that planar or toroidal graphs, noncentral commut-
+ing graphs of ﬁnite nonabelian groups, and disjoint unions of cliques are not CN-hyperenergetic.
+We prove the ﬁrst two assertions and extend the group bound to all ﬁnite noncommutative rings.
+The clique assertion has a prior proof by Tak, Dutta and Nath [4, Theorem 5.4]; Section 4 gives
+another proof and identiﬁes the exceptions to the strict inequality displayed there. Jannat, Nath
+and Das [2, Remark 4.7, equation (6), p. 15] supply the general estimate ECN (H) ≤ 4|E(H)|
+used for the group result.
+    For a ﬁnite simple graph H, let A be its adjacency matrix, D its diagonal degree matrix,
+and NH (v) the neighbors of v. Following Alwardi, Soner and Gutman [3, Deﬁnitions 1.5–1.7],
+put                    {
+                          |NH (u) ∩ NH (v)|, u ̸= v,                  ∑
+           CN(H)uv =                                       ECN (H) =      |λi (CN(H))|.
+                          0,                 u = v,                     i
+
+All eigenvalues are counted with multiplicity. Counting two-step walks gives CN(H) = A2 −D [3,
+Proposition 2.7]. For n ≥ 2, CN(Kn ) = (n − 2)(Jn − In ), where Jn is the all-ones matrix and In
+is the identity. Thus the comparison value is
+
+                         B(n) = ECN (Kn ) = 2(n − 1)(n − 2)       (n ≥ 1).
+
+The value at n = 1 is zero. A graph of positive order n is CN-hyperenergetic when ECN (H) >
+B(n).
+
+
+
+                                                 1
+Lemma 1. If H has m edges and r vertices of positive degree, then
+                                                          ∑
+              ECN (H) ≤ 4m,            ECN (H) ≤ 2            max{dH (v) − 1, 0} = 4m − 2r.
+                                                          v
+
+Proof. For the ﬁrst inequality, set P = A2 and Q = D, both positive semideﬁnite. In an
+orthonormal eigenbasis ui of P − Q, put pi = uT
+                                              i P ui ≥ 0 and qi = ui Qui ≥ 0. Then
+                                                                   T
+
+                  ∑                    ∑                  ∑
+                      |λi (P − Q)| =       |pi − qi | ≤       (pi + qi ) = tr P + tr Q = 4m.
+                  i                    i                  i
+
+For the second inequality, let Bv have an entry 1 at distinct vertices of NH (v) and zero elsewhere.
+                                      ∑
+Entrywise counting gives CN(H) = v Bv . If d = dH (v) ≥ 1, the nonzero block of Bv is Jd − Id ,
+whose eigenvalues are d−1 and −1 with multiplicity d−1. Its trace norm, the sum of its singular
+values, is 2(d − 1); for d = 0 it is zero. The trace norm of a real symmetric matrix equals the
+sum of its absolute eigenvalues. Its triangle inequality [2, Lemma 4.2] now gives the result, since
+∑
+  v dH (v) = 2m.
+
+
+2    All ﬁnite nonabelian groups and noncommutative rings
+For a group G, write Z(G) for its center and CG (x) for the centralizer of x. The graph Γc (G)
+has the individual elements of G \ Z(G) as vertices; distinct x, y are adjacent when xy = yx.
+Deﬁne Γc (R) in the same way for a ring R. Rings here are associative, with an abelian additive
+group; a multiplicative identity is not required.
+
+Theorem 2. Let G be a ﬁnite nonabelian group, z = |Z(G)|, and n = |G \ Z(G)|. Then z ≥ 1,
+n ≥ z + 2 ≥ 3, and
+                          ECN (Γc (G)) ≤ n(n − z − 2) < B(n).                         (1)
+In particular, Conjecture 2 of [1, Section 4, p. 11] holds.
+
+Proof. Put N = |G| = n + z. For noncentral x, the subgroup CG (x) is proper, so its index is at
+least two and |CG (x)| ≤ N/2. The disjoint union
+
+                                  CG (x) = Z(G) ∪˙ {x} ∪˙ NΓc (G) (x)
+
+therefore gives
+                           d(x) = |CG (x)| − z − 1,            2d(x) ≤ n − z − 2.               (2)
+There is a noncentral element, and its degree is nonnegative; hence n ≥ z + 2. Also z ≥ 1
+                                                             ∑
+because the identity is central. By Lemma 1, ECN (Γc (G)) ≤ 2 x d(x) ≤ n(n − z − 2). Finally,
+
+                             B(n) − n(n − z − 2) = (n − 2)2 + nz > 0.
+
+
+
+Corollary 3. If R is any ﬁnite noncommutative ring, z = |Z(R)|, and n = |R \ Z(R)|, then
+n ≥ z + 2 ≥ 3 and
+                           ECN (Γc (R)) ≤ n(n − z − 2) < B(n).
+
+Proof. The additive centralizer CR (x) = {y ∈ R : xy = yx} is a proper additive subgroup for
+noncentral x. Closure follows from x(y − w) = xy − xw = (y − w)x. Its order is at most |R|/2.
+The disjoint decomposition into Z(R), {x} and the neighbors of x is unchanged, and 0 ∈ Z(R).
+The proof of Theorem 2 applies word for word.
+
+
+
+
+                                                      2
+    Fasfous and Nath [5, Conjecture 3.12, p. 75] posed the non-hyperenergetic conclusion for
+ﬁnite rings whose noncentral centralizers are commutative (CC-rings). Tak, Dutta and Nath [4,
+Corollary 5.5, p. 15] proved that case. Corollary 3 removes the CC assumption; the extension
+to all ﬁnite noncommutative rings is not posed in either statement.
+
+Corollary 4. For either S = G or S = R as above, let p be the least prime divisor of |S|. Then
+                        ∑                                                         (           )
+                                                                                      n+z
+    ECN (Γc (S)) ≤ 2            max{|CS (x)| − z − 2, 0},     ECN (Γc (S)) ≤ 2n           −z−1 .
+                       x∈Z(S)
+                        /
+                                                                                       p
+
+Proof. The ﬁrst bound is the second inequality of Lemma 1 and the degree identity (2). The
+index of each proper centralizer subgroup divides |S|, so it is at least p. Replace |S|/2 by |S|/p
+in the degree argument.
+
+
+3    Planar and toroidal graphs
+We ﬁrst dispose of the small orders without enumerating all graphs.
+
+Lemma 5. Every simple graph on at most seven vertices and of positive order is non-CN-
+hyperenergetic.
+
+Proof. Isolated vertices do not aﬀect the energy, and B(n) is nondecreasing for positive integers.
+It therefore suﬃces to consider graphs with no isolated vertices; the cases of at most two vertices
+have energy zero. For orders n = 3, 4, 5, 6, 7, respectively, Lemma 1 gives ECN ≤ 4m−2n ≤ B(n)
+whenever
+                                       m ≤ 2, 5, 8, 13, 18,
+respectively. The remaining graphs, up to isomorphism, are Kn (3 ≤ n ≤ 7), Kn −e (5 ≤ n ≤ 7),
+and K7 with two edges removed, either disjoint or incident at a common endpoint.
+    Each remaining common-neighborhood matrix has exactly one positive eigenvalue. Here are
+the details. For Kn this follows from CN(Kn ) = (n − 2)(Jn − In ). For the other graphs partition
+the vertices as indicated below. The subspace constant on each part is invariant; the matrix
+acting on these constants is the quotient matrix Q. The remaining eigenvalues and the quotients
+are
+        removed edges; part sizes (                  Q            ) remaining eigenvalues
+                                           n−2      (n − 2)(n − 3)
+                e; 2, n − 2                                            [−(n − 2)]n−2
+                                          2(n − 3) (n − 2)(n − 3)
+                                                 (       )
+                                                   11 12
+                2K2 ; 4, 3                                              [−5]4 , [−1]1
+                                                   16 10
+                                                         
+                                                  0 8 12
+                                                         
+               K1,2 ; 1, 2, 4                   4 4 16                [−4]1 , [−5]3
+                                                  3 8 15
+
+For Kn − e, the ﬁrst part consists of the missing edge’s endpoints; for 2K2 it contains all four
+endpoints; for K1,2 the parts are the common endpoint, the two other endpoints, and the four
+remaining vertices. Within a part, zero-sum vectors give the displayed eigenvalues; in the 2K2
+case, the contrast of the two endpoint-pair sums gives −1. These vectors and the constant-
+on-part subspace span the whole space. The ﬁrst two quotients have negative determinants
+(n − 2)(n − 3)(4 − n) and −82. Their eigenvalues therefore have opposite signs. The last
+quotient has characteristic polynomial
+
+                                          t3 − 19t2 − 136t − 144.
+
+
+                                                    3
+Its roots are real because a quotient of a symmetric matrix for such a partition is similar to a
+symmetric matrix. Their product is 144 > 0, and their pairwise-product sum is −136 < 0, so
+exactly two are negative. Thus there is exactly one positive eigenvalue in every case.
+    For any zero-trace symmetric matrix with one positive eigenvalue ρ, its energy is 2ρ. Each
+row sum of CN(H) is at most (n − 1)(n − 2). The spectral radius satisﬁes the same bound, so
+2ρ ≤ B(n), as required.
+
+Theorem 6. If H is a ﬁnite simple planar or toroidal graph of positive order n, then ECN (H) ≤
+B(n). Thus Conjecture 1 of [1, Section 4, p. 11] holds.
+
+Proof. Delete isolated vertices, leaving r vertices and m edges. If r ≤ 7, apply Lemma 5; the
+empty remainder has energy zero. If r ≥ 8, Euler’s edge bound for a simple graph embeddable
+in the torus gives m ≤ 3r; this also holds for planar graphs. To see this, connect components
+by additional edges and choose a minimum-genus cellular embedding, of genus g ≤ 1. If the
+augmented graph has m′ edges and f faces, then r − m′ + f = 2 − 2g and 3f ≤ 2m′ , so
+m ≤ m′ ≤ 3r − 6 + 6g ≤ 3r. By Lemma 1, ECN ≤ 4m − 2r ≤ 10r, while
+
+                             B(r) − 10r = 2(r − 4)2 − 28 ≥ 4 > 0.
+
+Adding back isolated vertices can only increase the benchmark.
+
+
+4    The clique theorem and its equality cases
+The non-strict conclusion of the following proposition is Conjecture 3 of [1, Section 4, p. 11],
+proved by Tak, Dutta and Nath [4, Theorem 5.4, pp. 14–15].
+                                                                         ∑
+Proposition 7. If H = Ks1 ⊔ · · · ⊔ Ksk , with k ≥ 1, si ≥ 1 and n =     i si , then
+                                          ∑
+                            ECN (H) = 2       (si − 1)(si − 2) ≤ B(n).
+                                          i
+
+Equality holds exactly for k = 1, or k = 2 and s1 = s2 = 1.
+
+Proof. The matrix is block diagonal across components, so the energies add. Put f (s) = 2(s −
+1)(s − 2) for s ≥ 1. For positive integers a, b,
+
+                            f (a + b) − f (a) − f (b) = 4(ab − 1) ≥ 0,
+
+with equality exactly when a = b = 1. Merge components successively. If k ≥ 3, a second
+merger involving the ﬁrst merged part is strict, since that part has at least two vertices. This
+gives both directions of the equality characterization.
+
+    The unrestricted strict inequality displayed in [4, Theorem 5.4] therefore needs these excep-
+tions: a single clique, for example K3 , and 2K1 give equality. The source conjecture itself asks
+only for non-hyperenergeticity and is true as stated.
+
+
+
+
+                                                 4
+5    Coverage and mathematical evidence
+ Source item                      Coverage
+ [1], Conjecture 1                Proved: Theorem 6.
+ [1], Conjecture 2                Proved: Theorem 2, with a center-dependent bound.
+ [1], Conjecture 3                Reproved; prior proof Tak–Dutta–Nath (2026). Proposition 7 gives
+                                  all equality cases.
+ [4], Theorem 5.4, strict form    Refuted-and-corrected by Proposition 7; equality for K3 and 2K1 .
+ [5], Conjecture 3.12             Reproved; prior proof Tak–Dutta–Nath (2026), Corollary 5.5.
+                                  Corollary 3 extends it to all ﬁnite noncommutative rings (an ex-
+                                  tension not posed in that source).
+ [1], Theorems 7–17 and Corol-    Their non-hyperenergetic conclusions follow from Theorem 2; exact
+ laries 4–6                       energy formulas are not rederived.
+ [3], Open problems 1–2           Not covered in general: existence of CN-hyperenergetic graphs and
+                                  eﬀects of edge deletion. Lemma 5 excludes the former through order
+                                  seven.
+ [4], Problems 5.1–5.2            Not covered: integrality and hyperenergeticity for the distinct
+                                  minimum-second-neighborhood matrix.
+
+
+Formal statements and written proofs. The declaration NoncentralBound.result in
+NoncentralBound.lean states ECN (Γc (G)) ≤ B(n) for every ﬁnite nonabelian group. Its helpers
+cn_energy_le_twice_degree_sum and twice_degree_bound express the spectral and central-
+izer estimates; the center-dependent estimate occurs in the proof of result. The companion
+ﬁle CyclicExtensionRefutation.lean deﬁnes commonNeighbourMatrix with a zero diagonal,
+graphSpectrum with the full eigenvalue multiset, and graphEnergy with zero centering for CN-
+energy. The strict group comparison, ring and prime-divisor bounds, surface theorem, and clique
+equality cases have the written proofs above; they are distinct from the stated scope of result.
+
+Exact ﬁnite checks. The accompanying standard-library programs check the matrix identity,
+clique equality cases, ﬁnite group and ring centralizers, and the quotient matrices in Lemma 5
+using integers and rational numbers. The quotient characteristic polynomials and invariant
+subspaces are checked directly. The universal conclusions follow from the written proofs. The
+supporting JSON ﬁles specify the ﬁnite ranges and exact outputs.
+
+
+References
+[1] R. K. Nath, W. N. T. Fasfous, K. C. Das and Y. Shang, Common Neighborhood Energy of
+    Commuting Graphs of Finite Groups, Symmetry 13 (2021), 1651. doi:10.3390/sym13091651.
+
+[2] Firdous Ee Jannat, R. K. Nath and K. C. Das, Common neighborhood energies and their
+    relations with Zagreb index, arXiv:2402.15416v1 (2024).
+
+[3] A. Alwardi, N. D. Soner and I. Gutman, On the common-neighborhood energy of a graph,
+    Bull. Acad. Serbe Sci. Arts, Sci. Math. 36 (2011), 49–59. Full text.
+
+[4] P. Tak, J. Dutta and R. K. Nath, Minimum second neighborhood degree energy of commuting
+    graphs of ﬁnite rings, arXiv:2605.22160v1 (2026).
+
+[5] W. N. T. Fasfous and R. K. Nath, Common neighborhood spectrum and energy of commuting
+    graphs of ﬁnite rings, Palestine J. Math. 13(1) (2024), 66–76. Full text.
+
+This work is licensed under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+
+
+                                                 5
+
