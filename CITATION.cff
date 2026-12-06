@@ -1,11 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this work, cite it."
-title: "Proofs of Nath–Fasfous–Das–Shang's commuting and surface conjectures, and a sharp form of Tak–Dutta–Nath's clique theorem"
+title: "Sharp centralizer bounds and proofs of Nath–Fasfous–Das–Shang's CN-energy conjectures"
 authors:
   - name: "Haobo Ma"
   - name: "Wenlin Zhang"
-date-released: "2026-11-20"
-version: "2"
-url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/nath2021-commuting-cn-conjecture2?version=2"
-doi: "10.5281/zenodo.24398996"
+date-released: "2026-12-06"
+version: "3"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/nath2021-commuting-cn-conjecture2?version=3"
 license: "CC-BY-4.0"

@@ -1,0 +1,705 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\hypersetup{pdftitle={Sharp centralizer bounds and proofs of Nath--Fasfous--Das--Shang's CN-energy conjectures},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Common-neighborhood energy; commuting graphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\ECN}{E_{\mathrm{CN}}}
+\newcommand{\CN}{\mathrm{CN}}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\tr}{\operatorname{tr}}
+\title{Sharp centralizer bounds and proofs of Nath--Fasfous--Das--Shang's CN-energy conjectures}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{21 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For Nath--Fasfous--Das--Shang's Conjectures~1--3
+(\emph{Symmetry} \textbf{13} (2021), 1651, Section~4, p.~11), we prove
+the surface and commuting-graph statements and give an alternative proof
+with exact equality cases for Tak--Dutta--Nath's prior clique result
+(arXiv:2605.22160v1 (2026), Theorem~5.4, pp.~14--15).
+For every finite nonabelian group, the centralizer bound
+$\ECN\le n(n-z-2)$ is strict, where $n$ counts noncentral elements
+and $z$ counts central elements. For finite noncommutative associative
+rings, equality holds precisely for the two noncommutative rings of order four.
+The bound is nevertheless asymptotically sharp along $D_8\times C_t$,
+$Q_8\times C_t$ and a family of rings with identity.
+For any fixed group or ring, we compute the limiting ratio under enlargement
+by a commutative factor, characterize when it is one, and give a uniform
+$3/t$ error bound. Increasing extraspecial rank, or taking ordinary dihedral
+or generalized quaternion groups, instead gives limiting ratio one half.
+A neighborhood-clique decomposition also proves that every planar or
+toroidal graph is non-CN-hyperenergetic. For a union of cliques, equality
+with the complete-graph benchmark occurs exactly for one clique or two
+isolated vertices. The known family energy formulas are credited to their
+group and ring sources.
+\end{abstract}
+
+\section{The question and the spectral bounds}
+Nath, Fasfous, Das and Shang~\cite{NFDS} conjectured that planar or
+toroidal graphs, noncentral commuting graphs of finite nonabelian groups,
+and disjoint unions of cliques are not CN-hyperenergetic.
+We prove the first two assertions, extend the group bound to all finite
+noncommutative rings, and determine its equality and asymptotic sharpness. The clique assertion has a prior proof by Tak, Dutta
+and Nath~\cite[Theorem~5.4]{TDN}; Section~\ref{sec:cliques} gives another
+proof and identifies the exceptions to the strict inequality displayed there.
+Jannat, Nath and Das~\cite[Remark~4.7, equation~(6), p.~15]{JND} supply
+the general estimate $\ECN(H)\le4|E(H)|$ used for the group result.
+
+For a finite simple graph $H$, let $A$ be its adjacency matrix, $D$ its
+diagonal degree matrix, and $N_H(v)$ the neighbors of $v$. Following
+Alwardi, Soner and Gutman~\cite[Definitions~1.5--1.7]{ASG}, put
+\[
+ \CN(H)_{uv}=\begin{cases}|N_H(u)\cap N_H(v)|,&u\ne v,\\0,&u=v,\end{cases}
+ \qquad \ECN(H)=\sum_i|\lambda_i(\CN(H))|.
+\]
+All eigenvalues are counted with multiplicity. Counting two-step walks gives
+$\CN(H)=A^2-D$~\cite[Proposition~2.7]{ASG}.
+For $n\ge2$, $\CN(K_n)=(n-2)(J_n-I_n)$, where $J_n$ is the all-ones
+matrix and $I_n$ is the identity. Thus the comparison value is
+\[
+ B(n)=\ECN(K_n)=2(n-1)(n-2) \quad(n\ge1).
+\]
+The value at $n=1$ is zero. A graph of positive order $n$ is
+CN-hyperenergetic when $\ECN(H)>B(n)$.
+
+\begin{lemma}\label{lem:bounds}\label{lem:strict}
+If $H$ has $m$ edges and $r$ vertices of positive degree, then
+\[
+ \ECN(H)\le4m,\qquad
+ \ECN(H)\le2\sum_v\max\{d_H(v)-1,0\}=4m-2r.
+\]
+Moreover, $\ECN(H)=4m$ if and only if $m=0$.
+\end{lemma}
+\begin{proof}
+For the first inequality, set $P=A^2$ and $Q=D$, both positive
+semidefinite. In an orthonormal eigenbasis $u_i$ of $P-Q$, put
+$p_i=u_i^{\mathsf T}Pu_i\ge0$ and $q_i=u_i^{\mathsf T}Qu_i\ge0$.
+Then
+\[
+ \sum_i|\lambda_i(P-Q)|=\sum_i|p_i-q_i|
+ \le\sum_i(p_i+q_i)=\operatorname{tr}P+\operatorname{tr}Q=4m.
+\]
+For the second inequality, let $B_v$ have an entry~1 at distinct
+vertices of $N_H(v)$ and zero elsewhere. Entrywise counting gives
+$\CN(H)=\sum_v B_v$. If $d=d_H(v)\ge1$, the nonzero block of $B_v$
+is $J_d-I_d$, whose eigenvalues are $d-1$ and $-1$ with multiplicity
+$d-1$. Its trace norm, the sum of its singular values, is $2(d-1)$;
+for $d=0$ it is zero. The trace norm of a real symmetric matrix equals
+the sum of its absolute eigenvalues. Its triangle inequality
+\cite[Lemma~4.2]{JND} now gives
+the result, since $\sum_v d_H(v)=2m$.
+If $m>0$ then $r>0$, so $\ECN<4m$; when $m=0$ both sides vanish.
+\end{proof}
+
+\section{All finite nonabelian groups and noncommutative rings}
+For a group $G$, write $Z(G)$ for its center and $C_G(x)$ for the
+centralizer of $x$. The graph $\Gamma_c(G)$ has the individual elements
+of $G\setminus Z(G)$ as vertices; distinct $x,y$ are adjacent when
+$xy=yx$. Define $\Gamma_c(R)$ in the same way for a ring $R$.
+Rings here are associative, with an abelian additive group; a
+multiplicative identity is not required.
+
+\begin{theorem}\label{thm:groups}
+Let $G$ be a finite nonabelian group, $z=|Z(G)|$, and
+$n=|G\setminus Z(G)|$. Then $z\ge1$, $n\ge z+2\ge3$, and
+\begin{equation}\label{eq:main}
+ \ECN(\Gamma_c(G))\le n(n-z-2)<B(n).
+\end{equation}
+In particular, Conjecture~2 of~\cite[Section~4, p.~11]{NFDS} holds.
+\end{theorem}
+\begin{proof}
+Put $N=|G|=n+z$. For noncentral $x$, the subgroup $C_G(x)$ is proper,
+so its index is at least two and $|C_G(x)|\le N/2$. The disjoint union
+\[
+ C_G(x)=Z(G)\,\dot\cup\,\{x\}\,\dot\cup\,N_{\Gamma_c(G)}(x)
+\]
+therefore gives
+\begin{equation}\label{eq:degree}
+ d(x)=|C_G(x)|-z-1,\qquad 2d(x)\le n-z-2.
+\end{equation}
+There is a noncentral element, and its degree is nonnegative; hence
+$n\ge z+2$. Also $z\ge1$ because the identity is central.
+By Lemma~\ref{lem:bounds},
+$\ECN(\Gamma_c(G))\le2\sum_xd(x)\le n(n-z-2)$.
+Finally,
+\[
+ B(n)-n(n-z-2)=(n-2)^2+nz>0.
+\]
+\end{proof}
+
+\begin{corollary}\label{cor:rings}
+If $R$ is any finite noncommutative ring, $z=|Z(R)|$, and
+$n=|R\setminus Z(R)|$, then $n\ge z+2\ge3$ and
+\[
+ \ECN(\Gamma_c(R))\le n(n-z-2)<B(n).
+\]
+\end{corollary}
+\begin{proof}
+The additive centralizer $C_R(x)=\{y\in R:xy=yx\}$ is a proper
+additive subgroup for noncentral $x$. Closure follows from
+$x(y-w)=xy-xw=(y-w)x$. Its order is at most $|R|/2$.
+The disjoint decomposition into $Z(R)$, $\{x\}$ and the neighbors of
+$x$ is unchanged, and $0\in Z(R)$. The proof of
+Theorem~\ref{thm:groups} applies word for word.
+\end{proof}
+Fasfous and Nath~\cite[Conjecture~3.12, p.~75]{FN} posed the
+non-hyperenergetic conclusion for finite rings whose noncentral
+centralizers are commutative (CC-rings). Tak, Dutta and
+Nath~\cite[Corollary~5.5, p.~15]{TDN} proved that case.
+Corollary~\ref{cor:rings} removes the CC assumption; the extension to
+all finite noncommutative rings is not posed in either statement.
+
+\begin{corollary}\label{cor:prime}
+For either $S=G$ or $S=R$ as above, let $p$ be the least prime divisor
+of $|S|$. Then
+\[
+ \ECN(\Gamma_c(S))\le
+ 2\sum_{x\notin Z(S)}\max\{|C_S(x)|-z-2,0\},\qquad
+ \ECN(\Gamma_c(S))\le2n\left(\frac{n+z}{p}-z-1\right).
+\]
+\end{corollary}
+\begin{proof}
+The first bound is the second inequality of Lemma~\ref{lem:bounds}
+and the degree identity~\eqref{eq:degree}.
+The index of each proper centralizer subgroup divides $|S|$, so it
+is at least $p$. Replace $|S|/2$ by $|S|/p$ in the degree argument.
+\end{proof}
+
+\section{Strictness, equality, and the limiting ratio}
+For a finite nonabelian group or finite noncommutative ring $S$, put
+$B_S=n(n-z-2)$. This centralizer bound is stronger than the complete-graph
+benchmark $B(n)$; the question here is how much slack it must have.
+The degree formula can be written as
+\begin{equation}\label{eq:centralizer}
+ d(x)=|C_S(x)|-z-1\le\frac{|S|}{2}-z-1=\frac{n-z-2}{2}.
+\end{equation}
+\begin{theorem}\label{thm:main}
+The following assertions hold.
+\begin{enumerate}
+\item For every finite nonabelian group $G$, $B_G>0$ and
+$\ECN(\Gamma_c(G))<B_G$.
+\item For every finite noncommutative ring $R$, equality
+$\ECN(\Gamma_c(R))=B_R$ holds if and only if $|R|=4$.
+These rings are, up to isomorphism,
+\[
+ R_4=\left\{\begin{pmatrix}a&b\\0&0\end{pmatrix}:a,b\in\F_2\right\}
+ \quad\hbox{and}\quad R_4^{\mathrm{op}}.
+\]
+Their two energies and bounds are zero. In particular the inequality is
+strict for every noncommutative ring with identity.
+\item Fix such an $S$ and put $k_x=|C_S(x)|-z=d(x)+1$.
+For groups let $T_t$ be any abelian group of order $t$; for rings let
+$T_t$ be any commutative ring of order $t$. As $t\to\infty$ along any
+such factors,
+\begin{equation}\label{eq:limit}
+ \frac{\ECN(\Gamma_c(S\times T_t))}{B_{S\times T_t}}
+ \longrightarrow L(S):=\frac{2\sum_{x\notin Z(S)} k_x}{n(n-z)}\le1.
+\end{equation}
+Equality $L(S)=1$ holds exactly when every noncentral centralizer of
+$S$ has index two.
+In fact, writing $R_t(S)$ for the ratio on the left, for every $t\ge2$,
+\begin{equation}\label{eq:uniform}
+ L(S)(1-1/t)(1-2/t)\le R_t(S)\le L(S),\qquad
+ 0\le L(S)-R_t(S)\le3/t.
+\end{equation}
+The error estimate is independent of the base $S$.
+\end{enumerate}
+\end{theorem}
+The last assertion requires no hypothesis that centralizers are abelian.
+It explains why abelian enlargement of a fixed group and increasing the
+rank of a family can give different answers.
+
+In particular, the two sources of slack can be separated explicitly:
+\begin{equation}\label{eq:gap}
+ B_S-\ECN(\Gamma_c(S))\ge
+ \sum_{x\notin Z(S)}\bigl(|S|-2|C_S(x)|\bigr)+2r.
+\end{equation}
+This follows by subtracting $4m=2\sum_x(|C_S(x)|-z-1)$ from $B_S$
+and applying Lemma~\ref{lem:strict}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}(1)--(2)]
+For both types of $S$, $|S:Z(S)|\ge4$ (additive index for rings).
+Indeed, a group with cyclic central quotient is abelian. For a ring,
+if the additive quotient were cyclic, write every element as $ia+c$
+with $c$ central; then any two such elements commute by distributivity.
+Groups of order less than four are cyclic, so a noncyclic quotient has
+order at least four. Thus $n\ge3z$, and in particular $n-z>0$.
+The nonnegative degree in~\eqref{eq:centralizer} also gives $n-z-2\ge0$.
+
+Suppose $\ECN=B_S$. Since $\ECN\le4m\le B_S$,
+Lemma~\ref{lem:strict} forces $m=0$ and then $B_S=0$. Since $n>0$,
+this says $n=z+2$. Combining it with $n\ge3z$ and $z\ge1$ gives
+$z=1$, $n=3$ and $|S|=4$. No group of order four is nonabelian.
+If a nonabelian group had $B_G=0$, the same order argument would give
+this contradiction. This proves (1).
+
+For a noncommutative ring of order four, its additive group cannot be
+cyclic, and its center has order one by the quotient argument.
+Every noncentral additive centralizer is a proper subgroup containing
+$0$ and $x$, so has order two. The graph is $3K_1$ and equality holds.
+A nonzero ring with identity has the distinct central elements $0,1$,
+so it cannot be an equality case.
+
+The two noncommutative order-four rings are the $p=2$ cases E and F
+of Fine's classification~\cite[Theorem~2, p.~250]{Fine}.
+Here is a self-contained proof of this part. Their additive group
+is $\F_2^2$. Write $[a,b]=ab-ba$. The nonzero alternating bilinear
+commutator map has one-dimensional image, generated by a vector $f$.
+Choose $e$ independent of $f$; then $[e,f]=f$ because every invertible
+two-dimensional change of basis over $\F_2$ has determinant one.
+The identities
+\[
+ [e^2,f]=e[e,f]+[e,f]e=ef+fe=f,\qquad [e^2,e]=0
+\]
+give first $e^2=e+\beta f$ and then $\beta=0$.
+Likewise $[e,f^2]=0$ implies $f^2=\alpha e$, and $[f^2,f]=0$
+implies $\alpha=0$. Write $ef=p e+q f$. Associativity gives
+$(ef)f=e(f^2)=0$, whose $e$ coefficient is $p^2$, so $p=0$.
+Thus
+\[
+ e^2=e,\quad f^2=0,\quad ef=qf,\quad fe=(q+1)f,
+ \qquad q\in\F_2.
+\]
+These are $R_4$ and its opposite. The former has left identities but no
+right identity, and the latter has right identities but no left identity,
+so they are not isomorphic. This proves (2).
+\end{proof}
+
+\section{A limit for arbitrary commutative enlargements}
+For AC-groups and CC-rings, the limit follows by taking leading coefficients
+in the earlier exact product formulas~\cite[Corollary~3]{NFDS},
+\cite[Corollary~2.2]{FN}. The argument below removes those centralizer
+hypotheses, including for irregular commuting graphs.
+\begin{proof}[Proof of Theorem~\ref{thm:main}(3)]
+The center of the product is $Z(S)\times T_t$. Each noncentral element
+$x$ of $S$ therefore gives a fiber of $t$ vertices in the product graph.
+Each fiber is a clique; two distinct fibers are joined completely exactly
+when their original vertices are adjacent. In particular the graph depends
+on $T_t$ only through its order.
+
+Let $A$ be the $n$ by $n$ adjacency matrix of $\Gamma_c(S)$,
+$H=A+I_n$, and $K=\operatorname{diag}(k_x)$. With $J_t$ the all-ones
+matrix, the product adjacency and degree matrices are
+\[
+ A_t=H\otimes J_t-I_{nt},\qquad
+ D_t=tK\otimes I_t-I_{nt}.
+\]
+The orthogonal decomposition into vectors constant on each fiber and
+vectors summing to zero within each fiber is invariant under $A_t^2-D_t$.
+Using normalized constant vectors, its restriction to the first subspace is
+\begin{equation}\label{eq:Ft}
+ F_t=t^2H^2-2tH-tK+2I_n.
+\end{equation}
+On the zero-sum subspace of fiber $x$, its eigenvalue is $2-tk_x$,
+with multiplicity $t-1$. Hence the exact identity
+\begin{equation}\label{eq:energy-blowup}
+ \ECN(\Gamma_c(S\times T_t))
+ =\|F_t\|_1+(t-1)\sum_x|2-tk_x|
+\end{equation}
+holds for every positive integer $t$.
+
+Since $k_x\ge1$, the second term divided by $t^2$ tends to $\sum_xk_x$.
+Also $F_t/t^2\to H^2$ in the fixed finite-dimensional matrix space.
+Trace-norm continuity, or its triangle inequality applied to
+$F_t-t^2H^2$, gives
+\[
+ \|F_t\|_1/t^2\longrightarrow\|H^2\|_1
+ =\tr(H^2)=\sum_x(d(x)+1)=\sum_x k_x.
+\]
+Finally $n_t=nt$, $z_t=zt$, and
+$B_{S\times T_t}=nt((n-z)t-2)$. This denominator is positive for
+all sufficiently large $t$, and division proves~\eqref{eq:limit}.
+By~\eqref{eq:centralizer}, $2k_x\le n-z$ for every $x$.
+Their sum attains $n(n-z)$ exactly when each individual inequality
+is equality, equivalently $|C_S(x)|=|S|/2$ for every noncentral $x$.
+
+For the quantitative estimate, put $\kappa=\sum_x k_x$ and $Q=n(n-z)$;
+then $n\le\kappa$ and $2\kappa\le Q$. If $t\ge2$, all the fiber
+eigenvalues $2-tk_x$ are nonpositive. A trace-zero symmetric matrix has
+energy twice the sum of the absolute values of its negative eigenvalues,
+so~\eqref{eq:energy-blowup}, or just those fiber subspaces, gives
+\[
+ 2(t-1)(t\kappa-2n)\le\ECN(\Gamma_c(S\times T_t))
+ \le4m_t=2\kappa t^2-2nt.
+\]
+The denominator is $Qt^2-2nt>0$. The upper bound divided by it is at
+most $2\kappa/Q=L(S)$ because $Q\ge2\kappa$. For the lower bound,
+divide by $Qt^2$, which is at least the denominator, and use
+$n/\kappa\le1$. This gives the first pair of inequalities
+in~\eqref{eq:uniform}. Since $0\le L(S)\le1$, their difference is
+at most $L(S)(3/t-2/t^2)\le3/t$.
+\end{proof}
+
+\section{Sharp families and familiar contrasting families}
+The formulas for central quotient $C_p\times C_p$ and for abelian
+products of AC-groups are already in Nath, Fasfous, Das and
+Shang~\cite[Theorem~3(2), Corollary~3]{NFDS}.
+Fasfous and Nath~\cite[Theorem~2.3, Corollary~2.2]{FN} give the
+corresponding ring formulas. The following normalized consequences are
+included with their elementary graph descriptions, not as new energy formulas.
+
+\begin{corollary}\label{cor:sharp}
+If $G/Z(G)\cong C_2^2$, or the additive quotient $R/Z(R)\cong C_2^2$,
+then $\Gamma_c(S)=3K_z$ and
+\[
+ \ECN=6(z-1)(z-2),\qquad B_S=6z(z-1).
+\]
+For $z>1$, the ratio is $1-2/z$. Consequently both $D_8\times C_t$
+and $Q_8\times C_t$ have ratio $1-1/t$ for every $t\ge1$.
+The same is true of the unital rings
+$\mathrm{UT}_2(\F_2)\times\Z/t\Z$.
+There is no positive uniform gap below one for either groups or unital rings,
+even within the classes having abelian noncentral centralizers.
+\end{corollary}
+\begin{proof}
+Each of the three nonzero central cosets is a clique of size $z$.
+Two independent nonzero cosets cannot commute: representatives would
+generate the central quotient, and together with the center would make
+the whole group or ring commutative. Thus there are no cross edges.
+For $s\ge1$, $\ECN(K_s)=2(s-1)(s-2)$, including zero for $s=1,2$.
+Adding the three energies proves the formulas.
+The groups $D_8,Q_8$ have center of order two and central quotient $C_2^2$.
+For the triangular ring write an element as $(a,b,c)$, representing
+$\left(\begin{smallmatrix}a&b\\0&c\end{smallmatrix}\right)$.
+Its center consists of $(a,0,a)$, and the map $(a,b,c)\mapsto(a+c,b)$
+identifies its additive central quotient with $\F_2^2$.
+All the stated products therefore have center size $2t$.
+The three clique components show directly that each noncentral centralizer
+is commutative. Since the ratios tend to one, the asserted absence of a
+uniform multiplicative gap follows.
+\end{proof}
+For comparison, the nonunital rings $R_4\times\Z/t\Z$ have ratio
+$1-2/t$ for $t\ge2$; at $t=1$ both energy and bound vanish, so no ratio
+is defined. This distinguishes genuine asymptotic sharpness from the
+zero equality case.
+
+\begin{proposition}\label{prop:dihedral}
+Use $D_{2m}$ for the dihedral group of order $2m$, $m\ge3$, and
+$Q_{4m}$ for the generalized quaternion group of order $4m$, $m\ge2$.
+Their ratios are respectively
+\[
+ \frac{\ECN(\Gamma_c(D_{2m}))}{B_{D_{2m}}}
+ =\begin{cases}(m-3)/(2m-1),&m\text{ odd},\\
+ (m-4)/(2(m-1)),&m\text{ even},\end{cases}
+ \qquad
+ \frac{\ECN(\Gamma_c(Q_{4m}))}{B_{Q_{4m}}}
+ =\frac{m-2}{2m-1}.
+\]
+All these ratios tend to $1/2$ and are strictly less than $1/2$.
+\end{proposition}
+\begin{proof}
+The underlying energy formulas are~\cite[Corollary~2(3)--(4)]{NFDS}.
+Here is also a direct verification. In $D_{2m}$, the noncentral rotations
+form one clique, no reflection commutes with a noncentral rotation, and
+two reflections with exponents $a,b$ commute exactly when
+$2(a-b)=0\pmod m$. The graph is $K_{m-1}\sqcup mK_1$ for odd $m$,
+and $K_{m-2}\sqcup(m/2)K_2$ for even $m$. Their center sizes are one
+and two. Their energies are $2(m-2)(m-3)$ and $2(m-3)(m-4)$.
+For $Q_{4m}=\langle x,y:x^{2m}=1,y^2=x^m,yxy^{-1}=x^{-1}\rangle$,
+the same commutation calculation gives
+$K_{2m-2}\sqcup mK_2$, center size two, and energy
+$2(2m-3)(2m-4)$. Substitution into $n(n-z-2)$ gives the ratios.
+The strict comparisons and the limits follow from these rational formulas.
+\end{proof}
+
+\section{Extraspecial groups: the rank matters}
+For rank at least two, the transversal commuting graph has known strongly
+regular parameters~\cite[Proposition~3.3, p.~7]{PN}. The following
+calculation derives the energy and its limits from that structure;
+the regular adjacency-to-CN spectral conversion is
+\cite[Theorem~2.9]{ASG}. We include the commutator-form calculation
+to give the complete spectrum and the rank-one endpoint explicitly.
+\begin{proposition}\label{prop:extraspecial}
+Let $G$ be either extraspecial $2$-group of order $2^{1+2r}$,
+$r\ge1$, and put $q=2^r$ and $d=q^2-3$. Then
+\begin{equation}\label{eq:extraspecial}
+ \ECN(\Gamma_c(G))=
+ 2\left(d(d-1)+\frac{q^2-q-2}{2}(2q+4)\right),\qquad
+ B_G=4(q^2-1)(q^2-3).
+\end{equation}
+Thus its ratio tends to $1/2$ as $r\to\infty$.
+For any fixed $r$, however, the ratio for $G\times C_t$ tends to one
+as $t\to\infty$.
+\end{proposition}
+\begin{proof}
+Since $G'=Z(G)$ has order two, $G/Z(G)$ is a vector space $V$ of
+dimension $2r$ over $\F_2$: commutators are central and
+$[x^2,y]=[x,y]^2=1$. The commutator defines a nondegenerate alternating
+form $\beta$ on $V$, since the radical would lift to the center.
+Set $N=q^2-1$ and form the $N$ by $N$ matrix $H$ indexed by
+$V\setminus\{0\}$, with $H_{uv}=1$ when $\beta(u,v)=0$, including
+the diagonal. Its row sum is $q^2/2-1$. Distinct nonzero vectors over
+$\F_2$ are independent, so the simultaneous orthogonality conditions
+have $q^2/4$ solutions in $V$; after deleting zero there are $q^2/4-1$.
+Consequently
+\[
+ H^2=\frac{q^2}{4}I_N+\left(\frac{q^2}{4}-1\right)J_N.
+\]
+On the orthogonal complement of the constant vector, the eigenvalues
+are $q/2$ and $-q/2$. Their multiplicities $f,g$ satisfy
+$f+g=q^2-2$ and, using $\tr H=N$, $f-g=q$. Hence
+$f=(q^2+q-2)/2$ and $g=(q^2-q-2)/2$.
+
+Each nonzero central coset has two elements. The graph adjacency matrix
+is $H\otimes J_2-I_{2N}$ and is regular of degree $d=q^2-3$.
+Its eigenvalues are
+\[
+ d\ (1),\quad q-1\ (f),\quad -q-1\ (g),\quad -1\ (N).
+\]
+The corresponding CN eigenvalues are
+\[
+ d(d-1)\ (1),\quad 4-2q\ (f),\quad 4+2q\ (g),\quad 4-q^2\ (N).
+\]
+For $q=2$, all eigenvalues of positive multiplicity are zero. For
+$q\ge4$, the positive eigenvalues are the first and third entries.
+The CN matrix has trace zero, so its energy is twice their sum,
+proving~\eqref{eq:extraspecial}. The leading terms of energy and bound
+are $2q^4$ and $4q^4$, respectively. Finally every noncentral
+centralizer is the inverse image of a hyperplane of $V$, hence has index
+two; Theorem~\ref{thm:main}(3) applies for fixed $r$.
+\end{proof}
+
+\section{Planar and toroidal graphs}
+We first dispose of the small orders without enumerating all graphs.
+
+\begin{lemma}\label{lem:small}
+Every simple graph on at most seven vertices and of positive order is
+non-CN-hyperenergetic.
+\end{lemma}
+\begin{proof}
+Isolated vertices do not affect the energy, and $B(n)$ is nondecreasing
+for positive integers. It therefore suffices to consider graphs with no
+isolated vertices; the cases of at most two vertices have energy zero.
+For orders $n=3,4,5,6,7$, respectively, Lemma~\ref{lem:bounds} gives
+$\ECN\le4m-2n\le B(n)$ whenever
+\[
+ m\le2,\ 5,\ 8,\ 13,\ 18,
+\]
+respectively. The remaining graphs, up to isomorphism, are $K_n$
+($3\le n\le7$), $K_n-e$ ($5\le n\le7$), and $K_7$ with two edges
+removed, either disjoint or incident at a common endpoint.
+
+Each remaining common-neighborhood matrix has exactly one positive
+eigenvalue. Here are the details. For $K_n$ this follows from
+$\CN(K_n)=(n-2)(J_n-I_n)$. For the other graphs partition the vertices
+as indicated below. The subspace constant on each part is invariant;
+the matrix acting on these constants is the quotient matrix $Q$.
+The remaining eigenvalues and the quotients are
+\[
+\begin{array}{c|c|c}
+\text{removed edges; part sizes}&Q&\text{remaining eigenvalues}\\ \hline
+e;\ 2,n-2 &
+\begin{pmatrix}n-2&(n-2)(n-3)\\2(n-3)&(n-2)(n-3)\end{pmatrix}
+&[-(n-2)]^{n-2}\\[8pt]
+2K_2;\ 4,3&\begin{pmatrix}11&12\\16&10\end{pmatrix}&[-5]^4,[-1]^1\\[8pt]
+K_{1,2};\ 1,2,4&\begin{pmatrix}0&8&12\\4&4&16\\3&8&15\end{pmatrix}
+&[-4]^1,[-5]^3
+\end{array}
+\]
+For $K_n-e$, the first part consists of the missing edge's endpoints;
+for $2K_2$ it contains all four endpoints; for $K_{1,2}$ the parts are
+the common endpoint, the two other endpoints, and the four remaining
+vertices. Within a part, zero-sum vectors give the displayed eigenvalues;
+in the $2K_2$ case, the contrast of the two endpoint-pair sums gives $-1$.
+These vectors and the constant-on-part subspace span the whole space.
+The first two quotients have negative determinants
+$(n-2)(n-3)(4-n)$ and $-82$. Their eigenvalues therefore have opposite
+signs. The last quotient has characteristic polynomial
+\[
+ t^3-19t^2-136t-144.
+\]
+Its roots are real because a quotient of a symmetric matrix for such a
+partition is similar to a symmetric matrix. Their product is $144>0$,
+and their pairwise-product sum is $-136<0$, so exactly two are negative.
+Thus there is exactly one positive eigenvalue in every case.
+
+For any zero-trace symmetric matrix with one positive eigenvalue $\rho$,
+its energy is $2\rho$. Each row sum of $\CN(H)$ is at most
+$(n-1)(n-2)$. The spectral radius satisfies the same bound, so
+$2\rho\le B(n)$, as required.
+\end{proof}
+
+\begin{theorem}\label{thm:surfaces}
+If $H$ is a finite simple planar or toroidal graph of positive order $n$,
+then $\ECN(H)\le B(n)$. Thus Conjecture~1 of
+\cite[Section~4, p.~11]{NFDS} holds.
+\end{theorem}
+\begin{proof}
+Delete isolated vertices, leaving $r$ vertices and $m$ edges. If $r\le7$,
+apply Lemma~\ref{lem:small}; the empty remainder has energy zero.
+If $r\ge8$, Euler's edge bound for a simple graph embeddable in the
+torus gives $m\le3r$; this also holds for planar graphs. To see this,
+connect components by additional edges and choose a minimum-genus
+cellular embedding, of genus $g\le1$. If the augmented graph has $m'$
+edges and $f$ faces, then $r-m'+f=2-2g$ and $3f\le2m'$, so
+$m\le m'\le3r-6+6g\le3r$.
+By Lemma~\ref{lem:bounds}, $\ECN\le4m-2r\le10r$, while
+\[
+ B(r)-10r=2(r-4)^2-28\ge4>0.
+\]
+Adding back isolated vertices can only increase the benchmark.
+\end{proof}
+
+\section{The clique theorem and its equality cases}\label{sec:cliques}
+The non-strict conclusion of the following proposition is Conjecture~3
+of~\cite[Section~4, p.~11]{NFDS}, proved by Tak, Dutta and
+Nath~\cite[Theorem~5.4, pp.~14--15]{TDN}.
+
+\begin{proposition}\label{prop:cliques}
+If $H=K_{s_1}\sqcup\cdots\sqcup K_{s_k}$, with $k\ge1$, $s_i\ge1$
+and $n=\sum_i s_i$, then
+\[
+ \ECN(H)=2\sum_i(s_i-1)(s_i-2)\le B(n).
+\]
+Equality holds exactly for $k=1$, or $k=2$ and $s_1=s_2=1$.
+\end{proposition}
+\begin{proof}
+The matrix is block diagonal across components, so the energies add.
+Put $f(s)=2(s-1)(s-2)$ for $s\ge1$. For positive integers $a,b$,
+\[
+ f(a+b)-f(a)-f(b)=4(ab-1)\ge0,
+\]
+with equality exactly when $a=b=1$. Merge components successively.
+If $k\ge3$, a second merger involving the first merged part is strict,
+since that part has at least two vertices. This gives both directions
+of the equality characterization.
+\end{proof}
+The unrestricted strict inequality displayed in~\cite[Theorem~5.4]{TDN}
+therefore needs these exceptions: a single clique, for example $K_3$,
+and $2K_1$ give equality. The source conjecture itself asks only for
+non-hyperenergeticity and is true as stated.
+
+\section{Coverage and mathematical evidence}
+\begin{center}\small
+\begin{tabular}{@{}p{0.30\textwidth}p{0.64\textwidth}@{}}
+\toprule Source item & Coverage\\\midrule
+\cite{NFDS}, Conjecture 1 & Proved: Theorem~\ref{thm:surfaces}.\\[3pt]
+\cite{NFDS}, Conjecture 2 & Proved: Theorem~\ref{thm:groups}, with a center-dependent bound.\\[3pt]
+\cite{NFDS}, Conjecture 3 & Reproved; prior proof Tak--Dutta--Nath (2026).
+Proposition~\ref{prop:cliques} gives all equality cases.\\[3pt]
+\cite{TDN}, Theorem 5.4, strict form & Refuted-and-corrected by
+Proposition~\ref{prop:cliques}; equality for $K_3$ and $2K_1$.\\[3pt]
+\cite{FN}, Conjecture 3.12 & Reproved; prior proof Tak--Dutta--Nath (2026),
+Corollary 5.5. Corollary~\ref{cor:rings} extends it to all finite
+noncommutative rings (an extension not posed in that source).\\[3pt]
+\cite{NFDS}, Theorems 7--17 and Corollaries 4--6 & Their non-hyperenergetic
+conclusions follow from Theorem~\ref{thm:groups}; exact energy formulas
+are not rederived.\\[3pt]
+\cite{ASG}, Open problems 1--2 & Not covered in general: existence of
+CN-hyperenergetic graphs and effects of edge deletion. Lemma~\ref{lem:small}
+excludes the former through order seven.\\[3pt]
+\cite{TDN}, Problems 5.1--5.2 & Not covered: integrality and hyperenergeticity
+for the distinct minimum-second-neighborhood matrix.\\
+\bottomrule\end{tabular}\end{center}
+
+\paragraph{Formal statements and written proofs.}
+The declaration \texttt{NoncentralBound.result} in
+\href{https://github.com/the-omega-institute/trureturing/blob/b3bd002bc644799939f299fe6c6c26195e3bb998/D5/S3/Combinatorics/Graph/CommonNeighborhood/NoncentralBound.lean}{\texttt{NoncentralBound.lean}}
+states $\ECN(\Gamma_c(G))\le B(n)$ for every finite nonabelian group.
+Its helpers \texttt{cn\_energy\_le\_twice\_degree\_sum} and
+\texttt{twice\_degree\_bound} express the spectral and centralizer estimates;
+the center-dependent estimate occurs in the proof of \texttt{result}.
+The companion file
+\href{https://github.com/the-omega-institute/trureturing/blob/b3bd002bc644799939f299fe6c6c26195e3bb998/D5/S3/Combinatorics/Graph/SubgroupGenerating/CyclicExtensionRefutation.lean}{\texttt{CyclicExtensionRefutation.lean}}
+defines \texttt{commonNeighbourMatrix} with a zero diagonal,
+\texttt{graphSpectrum} with the full eigenvalue multiset, and
+\texttt{graphEnergy} with zero centering for CN-energy.
+The strict centralizer comparison, ring equality classification,
+commutative-enlargement limit and uniform error bound, prime-divisor bounds,
+family spectra and limits, surface theorem, and clique equality cases
+have the written proofs above;
+they are distinct from the stated scope of \texttt{result}.
+
+\paragraph{Exact finite checks.}
+The accompanying standard-library programs check the matrix identity,
+clique equality cases, finite group and ring centralizers, and the quotient
+matrices in Lemma~\ref{lem:small} using integers and rational numbers.
+The quotient characteristic polynomials and invariant subspaces are checked
+directly. The universal conclusions follow from the written proofs.
+The supporting JSON files specify the finite ranges and exact outputs.
+
+\section{Exact finite computations}
+The accompanying \texttt{verify\_sharpness.py} constructs multiplication tables,
+finds centers and commuting graphs, and factors the integer characteristic
+polynomial of $A^2-D$. It uses SymPy~1.14.0 and exact rational ratios,
+not numerical eigenvalue approximations. The 52 cases in \texttt{checks.json}
+are $D_8\times C_t$ ($1\le t\le6$), $Q_8\times C_t$ ($1\le t\le4$),
+$D_{2m}$ ($3\le m\le14$), $Q_{4m}$ ($2\le m\le8$), extraspecial
+groups of ranks $1,2,3$, the rank-two example times $C_2,C_3$,
+$\mathrm{UT}_2(\F_2)\times\Z/t\Z$ and $R_4\times\Z/t\Z$
+($1\le t\le6$), $R_4^{\mathrm{op}}$, and $S_3\times C_t$
+($1\le t\le5$). The extraspecial model uses triples
+$(a,b,c)\in\F_2^r\times\F_2^r\times\F_2$ with product
+$(a+a',b+b',c+c'+b\cdot a')$; bilinearity gives associativity and
+the commutator form above.
+For $S_3\times C_t$, the graph is $K_{2t}\sqcup3K_t$, so its energy
+is $14t^2-30t+16$, its bound is $20t^2-10t$, and its limit $7/10$
+also illustrates~\eqref{eq:limit} away from the extremal value.
+Selected outputs are:
+\begin{center}
+\begin{tabular}{@{}lrrrrl@{}}\toprule
+$S$ & $|S|$ & $n$ & $\ECN$ & $B_S$ & Ratio\\\midrule
+$D_8$ &8&6&0&12&$0$\\
+$D_8\times C_2$ &16&12&36&72&$1/2$\\
+$D_8\times C_3$ &24&18&120&180&$2/3$\\
+$D_8\times C_6$ &48&36&660&792&$5/6$\\
+$D_{10}$ &10&9&12&54&$2/9$\\
+$Q_{12}$ &12&10&12&60&$1/5$\\
+Extraspecial, $r=2$ &32&30&432&780&$36/65$\\
+Extraspecial, $r=3$ &128&126&8400&15372&$700/1281$\\
+$R_4$ &4&3&0&0&undefined\\
+$\mathrm{UT}_2(\F_2)\times\Z/3\Z$ &24&18&120&180&$2/3$\\\bottomrule
+\end{tabular}
+\end{center}
+These finite cases check the stated spectra and examples. The universal
+strictness, equality classification and limits follow from the written proofs.
+
+\begin{thebibliography}{9}
+\bibitem{NFDS} R.~K.~Nath, W.~N.~T.~Fasfous, K.~C.~Das and Y.~Shang,
+Common Neighborhood Energy of Commuting Graphs of Finite Groups,
+\emph{Symmetry} \textbf{13} (2021), 1651.
+\href{https://doi.org/10.3390/sym13091651}{doi:10.3390/sym13091651}.
+\bibitem{JND} Firdous Ee Jannat, R.~K.~Nath and K.~C.~Das,
+Common neighborhood energies and their relations with Zagreb index,
+\href{https://arxiv.org/abs/2402.15416v1}{arXiv:2402.15416v1} (2024).
+\bibitem{FN} W.~N.~T.~Fasfous and R.~K.~Nath,
+Common neighborhood spectrum and energy of commuting graphs of finite rings,
+\emph{Palestine Journal of Mathematics} \textbf{13}(1) (2024), 66--76.
+\url{https://pjm.ppu.edu/sites/default/files/papers/PJM_13\%281\%29_2024_66_to_76.pdf}.
+\bibitem{ASG} A.~Alwardi, N.~D.~Soner and I.~Gutman,
+On the common-neighborhood energy of a graph,
+\emph{Bulletin de l'Acad\'emie serbe des sciences et des arts,
+Sciences math\'ematiques} \textbf{36} (2011), 49--59.
+\url{https://www.maths.tcd.ie/EMIS/journals/BSANU/36/r4.pdf}.
+\bibitem{Fine} B.~Fine, Classification of Finite Rings of Order $p^2$,
+\emph{Mathematics Magazine} \textbf{66}(4) (1993), 248--252.
+\href{https://doi.org/10.1080/0025570X.1993.11996133}{doi:10.1080/0025570X.1993.11996133}.
+\bibitem{PN} J.~C.~M.~Pezzott and I.~N.~Nakaoka,
+Commuting graph of a group on a transversal,
+\href{https://arxiv.org/abs/1807.01821v1}{arXiv:1807.01821v1} (2018).
+\bibitem{TDN} P.~Tak, J.~Dutta and R.~K.~Nath,
+Minimum second neighborhood degree energy of commuting graphs of finite rings,
+\href{https://arxiv.org/abs/2605.22160v1}{arXiv:2605.22160v1} (2026).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

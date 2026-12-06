@@ -1,0 +1,1381 @@
+{
+  "schema_version": 1,
+  "arithmetic": "integer characteristic polynomials and exact rational ratios",
+  "matrix_definition": "CN=A^2-D, with every eigenvalue counted and zero diagonal",
+  "case_count": 52,
+  "sympy_version": "1.14.0",
+  "cases": [
+    {
+      "name": "group:D8xC1",
+      "order": 8,
+      "n": 6,
+      "z": 2,
+      "edges": 3,
+      "energy": 0,
+      "bound": 12,
+      "ratio": "0",
+      "spectrum": {
+        "0": 6
+      },
+      "degree_multiplicities": {
+        "1": 6
+      },
+      "component_sizes": [
+        2,
+        2,
+        2
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:D8xC2",
+      "order": 16,
+      "n": 12,
+      "z": 4,
+      "edges": 18,
+      "energy": 36,
+      "bound": 72,
+      "ratio": "1/2",
+      "spectrum": {
+        "-2": 9,
+        "6": 3
+      },
+      "degree_multiplicities": {
+        "3": 12
+      },
+      "component_sizes": [
+        4,
+        4,
+        4
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:D8xC3",
+      "order": 24,
+      "n": 18,
+      "z": 6,
+      "edges": 45,
+      "energy": 120,
+      "bound": 180,
+      "ratio": "2/3",
+      "spectrum": {
+        "-4": 15,
+        "20": 3
+      },
+      "degree_multiplicities": {
+        "5": 18
+      },
+      "component_sizes": [
+        6,
+        6,
+        6
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:D8xC4",
+      "order": 32,
+      "n": 24,
+      "z": 8,
+      "edges": 84,
+      "energy": 252,
+      "bound": 336,
+      "ratio": "3/4",
+      "spectrum": {
+        "-6": 21,
+        "42": 3
+      },
+      "degree_multiplicities": {
+        "7": 24
+      },
+      "component_sizes": [
+        8,
+        8,
+        8
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:D8xC5",
+      "order": 40,
+      "n": 30,
+      "z": 10,
+      "edges": 135,
+      "energy": 432,
+      "bound": 540,
+      "ratio": "4/5",
+      "spectrum": {
+        "-8": 27,
+        "72": 3
+      },
+      "degree_multiplicities": {
+        "9": 30
+      },
+      "component_sizes": [
+        10,
+        10,
+        10
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:D8xC6",
+      "order": 48,
+      "n": 36,
+      "z": 12,
+      "edges": 198,
+      "energy": 660,
+      "bound": 792,
+      "ratio": "5/6",
+      "spectrum": {
+        "-10": 33,
+        "110": 3
+      },
+      "degree_multiplicities": {
+        "11": 36
+      },
+      "component_sizes": [
+        12,
+        12,
+        12
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:Q8xC1",
+      "order": 8,
+      "n": 6,
+      "z": 2,
+      "edges": 3,
+      "energy": 0,
+      "bound": 12,
+      "ratio": "0",
+      "spectrum": {
+        "0": 6
+      },
+      "degree_multiplicities": {
+        "1": 6
+      },
+      "component_sizes": [
+        2,
+        2,
+        2
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:Q8xC2",
+      "order": 16,
+      "n": 12,
+      "z": 4,
+      "edges": 18,
+      "energy": 36,
+      "bound": 72,
+      "ratio": "1/2",
+      "spectrum": {
+        "-2": 9,
+        "6": 3
+      },
+      "degree_multiplicities": {
+        "3": 12
+      },
+      "component_sizes": [
+        4,
+        4,
+        4
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:Q8xC3",
+      "order": 24,
+      "n": 18,
+      "z": 6,
+      "edges": 45,
+      "energy": 120,
+      "bound": 180,
+      "ratio": "2/3",
+      "spectrum": {
+        "-4": 15,
+        "20": 3
+      },
+      "degree_multiplicities": {
+        "5": 18
+      },
+      "component_sizes": [
+        6,
+        6,
+        6
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:Q8xC4",
+      "order": 32,
+      "n": 24,
+      "z": 8,
+      "edges": 84,
+      "energy": 252,
+      "bound": 336,
+      "ratio": "3/4",
+      "spectrum": {
+        "-6": 21,
+        "42": 3
+      },
+      "degree_multiplicities": {
+        "7": 24
+      },
+      "component_sizes": [
+        8,
+        8,
+        8
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:D6",
+      "order": 6,
+      "n": 5,
+      "z": 1,
+      "edges": 1,
+      "energy": 0,
+      "bound": 10,
+      "ratio": "0",
+      "spectrum": {
+        "0": 5
+      },
+      "degree_multiplicities": {
+        "0": 3,
+        "1": 2
+      },
+      "component_sizes": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:D8",
+      "order": 8,
+      "n": 6,
+      "z": 2,
+      "edges": 3,
+      "energy": 0,
+      "bound": 12,
+      "ratio": "0",
+      "spectrum": {
+        "0": 6
+      },
+      "degree_multiplicities": {
+        "1": 6
+      },
+      "component_sizes": [
+        2,
+        2,
+        2
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:D10",
+      "order": 10,
+      "n": 9,
+      "z": 1,
+      "edges": 6,
+      "energy": 12,
+      "bound": 54,
+      "ratio": "2/9",
+      "spectrum": {
+        "-2": 3,
+        "0": 5,
+        "6": 1
+      },
+      "degree_multiplicities": {
+        "0": 5,
+        "3": 4
+      },
+      "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:D12",
+      "order": 12,
+      "n": 10,
+      "z": 2,
+      "edges": 9,
+      "energy": 12,
+      "bound": 60,
+      "ratio": "1/5",
+      "spectrum": {
+        "-2": 3,
+        "0": 6,
+        "6": 1
+      },
+      "degree_multiplicities": {
+        "1": 6,
+        "3": 4
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        4
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:D14",
+      "order": 14,
+      "n": 13,
+      "z": 1,
+      "edges": 15,
+      "energy": 40,
+      "bound": 130,
+      "ratio": "4/13",
+      "spectrum": {
+        "-4": 5,
+        "0": 7,
+        "20": 1
+      },
+      "degree_multiplicities": {
+        "0": 7,
+        "5": 6
+      },
+      "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:D16",
+      "order": 16,
+      "n": 14,
+      "z": 2,
+      "edges": 19,
+      "energy": 40,
+      "bound": 140,
+      "ratio": "2/7",
+      "spectrum": {
+        "-4": 5,
+        "0": 8,
+        "20": 1
+      },
+      "degree_multiplicities": {
+        "1": 8,
+        "5": 6
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        2,
+        6
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:D18",
+      "order": 18,
+      "n": 17,
+      "z": 1,
+      "edges": 28,
+      "energy": 84,
+      "bound": 238,
+      "ratio": "6/17",
+      "spectrum": {
+        "-6": 7,
+        "0": 9,
+        "42": 1
+      },
+      "degree_multiplicities": {
+        "0": 9,
+        "7": 8
+      },
+      "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        8
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:D20",
+      "order": 20,
+      "n": 18,
+      "z": 2,
+      "edges": 33,
+      "energy": 84,
+      "bound": 252,
+      "ratio": "1/3",
+      "spectrum": {
+        "-6": 7,
+        "0": 10,
+        "42": 1
+      },
+      "degree_multiplicities": {
+        "1": 10,
+        "7": 8
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        8
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:D22",
+      "order": 22,
+      "n": 21,
+      "z": 1,
+      "edges": 45,
+      "energy": 144,
+      "bound": 378,
+      "ratio": "8/21",
+      "spectrum": {
+        "-8": 9,
+        "0": 11,
+        "72": 1
+      },
+      "degree_multiplicities": {
+        "0": 11,
+        "9": 10
+      },
+      "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        10
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:D24",
+      "order": 24,
+      "n": 22,
+      "z": 2,
+      "edges": 51,
+      "energy": 144,
+      "bound": 396,
+      "ratio": "4/11",
+      "spectrum": {
+        "-8": 9,
+        "0": 12,
+        "72": 1
+      },
+      "degree_multiplicities": {
+        "1": 12,
+        "9": 10
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        10
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:D26",
+      "order": 26,
+      "n": 25,
+      "z": 1,
+      "edges": 66,
+      "energy": 220,
+      "bound": 550,
+      "ratio": "2/5",
+      "spectrum": {
+        "-10": 11,
+        "0": 13,
+        "110": 1
+      },
+      "degree_multiplicities": {
+        "0": 13,
+        "11": 12
+      },
+      "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        12
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:D28",
+      "order": 28,
+      "n": 26,
+      "z": 2,
+      "edges": 73,
+      "energy": 220,
+      "bound": 572,
+      "ratio": "5/13",
+      "spectrum": {
+        "-10": 11,
+        "0": 14,
+        "110": 1
+      },
+      "degree_multiplicities": {
+        "1": 14,
+        "11": 12
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        12
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:Q8",
+      "order": 8,
+      "n": 6,
+      "z": 2,
+      "edges": 3,
+      "energy": 0,
+      "bound": 12,
+      "ratio": "0",
+      "spectrum": {
+        "0": 6
+      },
+      "degree_multiplicities": {
+        "1": 6
+      },
+      "component_sizes": [
+        2,
+        2,
+        2
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:Q12",
+      "order": 12,
+      "n": 10,
+      "z": 2,
+      "edges": 9,
+      "energy": 12,
+      "bound": 60,
+      "ratio": "1/5",
+      "spectrum": {
+        "-2": 3,
+        "0": 6,
+        "6": 1
+      },
+      "degree_multiplicities": {
+        "1": 6,
+        "3": 4
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        4
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:Q16",
+      "order": 16,
+      "n": 14,
+      "z": 2,
+      "edges": 19,
+      "energy": 40,
+      "bound": 140,
+      "ratio": "2/7",
+      "spectrum": {
+        "-4": 5,
+        "0": 8,
+        "20": 1
+      },
+      "degree_multiplicities": {
+        "1": 8,
+        "5": 6
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        2,
+        6
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:Q20",
+      "order": 20,
+      "n": 18,
+      "z": 2,
+      "edges": 33,
+      "energy": 84,
+      "bound": 252,
+      "ratio": "1/3",
+      "spectrum": {
+        "-6": 7,
+        "0": 10,
+        "42": 1
+      },
+      "degree_multiplicities": {
+        "1": 10,
+        "7": 8
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        8
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:Q24",
+      "order": 24,
+      "n": 22,
+      "z": 2,
+      "edges": 51,
+      "energy": 144,
+      "bound": 396,
+      "ratio": "4/11",
+      "spectrum": {
+        "-8": 9,
+        "0": 12,
+        "72": 1
+      },
+      "degree_multiplicities": {
+        "1": 12,
+        "9": 10
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        10
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:Q28",
+      "order": 28,
+      "n": 26,
+      "z": 2,
+      "edges": 73,
+      "energy": 220,
+      "bound": 572,
+      "ratio": "5/13",
+      "spectrum": {
+        "-10": 11,
+        "0": 14,
+        "110": 1
+      },
+      "degree_multiplicities": {
+        "1": 14,
+        "11": 12
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        12
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:Q32",
+      "order": 32,
+      "n": 30,
+      "z": 2,
+      "edges": 99,
+      "energy": 312,
+      "bound": 780,
+      "ratio": "2/5",
+      "spectrum": {
+        "-12": 13,
+        "0": 16,
+        "156": 1
+      },
+      "degree_multiplicities": {
+        "1": 16,
+        "13": 14
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        14
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:extraspecial-rank-1",
+      "order": 8,
+      "n": 6,
+      "z": 2,
+      "edges": 3,
+      "energy": 0,
+      "bound": 12,
+      "ratio": "0",
+      "spectrum": {
+        "0": 6
+      },
+      "degree_multiplicities": {
+        "1": 6
+      },
+      "component_sizes": [
+        2,
+        2,
+        2
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:extraspecial-rank-2",
+      "order": 32,
+      "n": 30,
+      "z": 2,
+      "edges": 195,
+      "energy": 432,
+      "bound": 780,
+      "ratio": "36/65",
+      "spectrum": {
+        "-12": 15,
+        "-4": 9,
+        "12": 5,
+        "156": 1
+      },
+      "degree_multiplicities": {
+        "13": 30
+      },
+      "component_sizes": [
+        30
+      ],
+      "components_are_cliques": false,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:extraspecial-rank-3",
+      "order": 128,
+      "n": 126,
+      "z": 2,
+      "edges": 3843,
+      "energy": 8400,
+      "bound": 15372,
+      "ratio": "100/183",
+      "spectrum": {
+        "-60": 63,
+        "-12": 35,
+        "20": 27,
+        "3660": 1
+      },
+      "degree_multiplicities": {
+        "61": 126
+      },
+      "component_sizes": [
+        126
+      ],
+      "components_are_cliques": false,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:extraspecial-rank-2xC2",
+      "order": 64,
+      "n": 60,
+      "z": 4,
+      "edges": 810,
+      "energy": 2340,
+      "bound": 3240,
+      "ratio": "13/18",
+      "spectrum": {
+        "-26": 45,
+        "22": 9,
+        "54": 5,
+        "702": 1
+      },
+      "degree_multiplicities": {
+        "27": 60
+      },
+      "component_sizes": [
+        60
+      ],
+      "components_are_cliques": false,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:extraspecial-rank-2xC3",
+      "order": 96,
+      "n": 90,
+      "z": 6,
+      "edges": 1845,
+      "energy": 6000,
+      "bound": 7380,
+      "ratio": "100/123",
+      "spectrum": {
+        "-40": 75,
+        "80": 9,
+        "128": 5,
+        "1640": 1
+      },
+      "degree_multiplicities": {
+        "41": 90
+      },
+      "component_sizes": [
+        90
+      ],
+      "components_are_cliques": false,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:UT2F2xZmod1",
+      "order": 8,
+      "n": 6,
+      "z": 2,
+      "edges": 3,
+      "energy": 0,
+      "bound": 12,
+      "ratio": "0",
+      "spectrum": {
+        "0": 6
+      },
+      "degree_multiplicities": {
+        "1": 6
+      },
+      "component_sizes": [
+        2,
+        2,
+        2
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:UT2F2xZmod2",
+      "order": 16,
+      "n": 12,
+      "z": 4,
+      "edges": 18,
+      "energy": 36,
+      "bound": 72,
+      "ratio": "1/2",
+      "spectrum": {
+        "-2": 9,
+        "6": 3
+      },
+      "degree_multiplicities": {
+        "3": 12
+      },
+      "component_sizes": [
+        4,
+        4,
+        4
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:UT2F2xZmod3",
+      "order": 24,
+      "n": 18,
+      "z": 6,
+      "edges": 45,
+      "energy": 120,
+      "bound": 180,
+      "ratio": "2/3",
+      "spectrum": {
+        "-4": 15,
+        "20": 3
+      },
+      "degree_multiplicities": {
+        "5": 18
+      },
+      "component_sizes": [
+        6,
+        6,
+        6
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:UT2F2xZmod4",
+      "order": 32,
+      "n": 24,
+      "z": 8,
+      "edges": 84,
+      "energy": 252,
+      "bound": 336,
+      "ratio": "3/4",
+      "spectrum": {
+        "-6": 21,
+        "42": 3
+      },
+      "degree_multiplicities": {
+        "7": 24
+      },
+      "component_sizes": [
+        8,
+        8,
+        8
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:UT2F2xZmod5",
+      "order": 40,
+      "n": 30,
+      "z": 10,
+      "edges": 135,
+      "energy": 432,
+      "bound": 540,
+      "ratio": "4/5",
+      "spectrum": {
+        "-8": 27,
+        "72": 3
+      },
+      "degree_multiplicities": {
+        "9": 30
+      },
+      "component_sizes": [
+        10,
+        10,
+        10
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:UT2F2xZmod6",
+      "order": 48,
+      "n": 36,
+      "z": 12,
+      "edges": 198,
+      "energy": 660,
+      "bound": 792,
+      "ratio": "5/6",
+      "spectrum": {
+        "-10": 33,
+        "110": 3
+      },
+      "degree_multiplicities": {
+        "11": 36
+      },
+      "component_sizes": [
+        12,
+        12,
+        12
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:R4xZmod1",
+      "order": 4,
+      "n": 3,
+      "z": 1,
+      "edges": 0,
+      "energy": 0,
+      "bound": 0,
+      "ratio": null,
+      "spectrum": {
+        "0": 3
+      },
+      "degree_multiplicities": {
+        "0": 3
+      },
+      "component_sizes": [
+        1,
+        1,
+        1
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:R4xZmod2",
+      "order": 8,
+      "n": 6,
+      "z": 2,
+      "edges": 3,
+      "energy": 0,
+      "bound": 12,
+      "ratio": "0",
+      "spectrum": {
+        "0": 6
+      },
+      "degree_multiplicities": {
+        "1": 6
+      },
+      "component_sizes": [
+        2,
+        2,
+        2
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:R4xZmod3",
+      "order": 12,
+      "n": 9,
+      "z": 3,
+      "edges": 9,
+      "energy": 12,
+      "bound": 36,
+      "ratio": "1/3",
+      "spectrum": {
+        "-1": 6,
+        "2": 3
+      },
+      "degree_multiplicities": {
+        "2": 9
+      },
+      "component_sizes": [
+        3,
+        3,
+        3
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:R4xZmod4",
+      "order": 16,
+      "n": 12,
+      "z": 4,
+      "edges": 18,
+      "energy": 36,
+      "bound": 72,
+      "ratio": "1/2",
+      "spectrum": {
+        "-2": 9,
+        "6": 3
+      },
+      "degree_multiplicities": {
+        "3": 12
+      },
+      "component_sizes": [
+        4,
+        4,
+        4
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:R4xZmod5",
+      "order": 20,
+      "n": 15,
+      "z": 5,
+      "edges": 30,
+      "energy": 72,
+      "bound": 120,
+      "ratio": "3/5",
+      "spectrum": {
+        "-3": 12,
+        "12": 3
+      },
+      "degree_multiplicities": {
+        "4": 15
+      },
+      "component_sizes": [
+        5,
+        5,
+        5
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:R4xZmod6",
+      "order": 24,
+      "n": 18,
+      "z": 6,
+      "edges": 45,
+      "energy": 120,
+      "bound": 180,
+      "ratio": "2/3",
+      "spectrum": {
+        "-4": 15,
+        "20": 3
+      },
+      "degree_multiplicities": {
+        "5": 18
+      },
+      "component_sizes": [
+        6,
+        6,
+        6
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "ring:R4-opposite",
+      "order": 4,
+      "n": 3,
+      "z": 1,
+      "edges": 0,
+      "energy": 0,
+      "bound": 0,
+      "ratio": null,
+      "spectrum": {
+        "0": 3
+      },
+      "degree_multiplicities": {
+        "0": 3
+      },
+      "component_sizes": [
+        1,
+        1,
+        1
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": true
+    },
+    {
+      "name": "group:S3xC1",
+      "order": 6,
+      "n": 5,
+      "z": 1,
+      "edges": 1,
+      "energy": 0,
+      "bound": 10,
+      "ratio": "0",
+      "spectrum": {
+        "0": 5
+      },
+      "degree_multiplicities": {
+        "0": 3,
+        "1": 2
+      },
+      "component_sizes": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:S3xC2",
+      "order": 12,
+      "n": 10,
+      "z": 2,
+      "edges": 9,
+      "energy": 12,
+      "bound": 60,
+      "ratio": "1/5",
+      "spectrum": {
+        "-2": 3,
+        "0": 6,
+        "6": 1
+      },
+      "degree_multiplicities": {
+        "1": 6,
+        "3": 4
+      },
+      "component_sizes": [
+        2,
+        2,
+        2,
+        4
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:S3xC3",
+      "order": 18,
+      "n": 15,
+      "z": 3,
+      "edges": 24,
+      "energy": 52,
+      "bound": 150,
+      "ratio": "26/75",
+      "spectrum": {
+        "-4": 5,
+        "-1": 6,
+        "2": 3,
+        "20": 1
+      },
+      "degree_multiplicities": {
+        "2": 9,
+        "5": 6
+      },
+      "component_sizes": [
+        3,
+        3,
+        3,
+        6
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:S3xC4",
+      "order": 24,
+      "n": 20,
+      "z": 4,
+      "edges": 46,
+      "energy": 120,
+      "bound": 280,
+      "ratio": "3/7",
+      "spectrum": {
+        "-6": 7,
+        "-2": 9,
+        "6": 3,
+        "42": 1
+      },
+      "degree_multiplicities": {
+        "3": 12,
+        "7": 8
+      },
+      "component_sizes": [
+        4,
+        4,
+        4,
+        8
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    },
+    {
+      "name": "group:S3xC5",
+      "order": 30,
+      "n": 25,
+      "z": 5,
+      "edges": 75,
+      "energy": 216,
+      "bound": 450,
+      "ratio": "12/25",
+      "spectrum": {
+        "-8": 9,
+        "-3": 12,
+        "12": 3,
+        "72": 1
+      },
+      "degree_multiplicities": {
+        "4": 15,
+        "9": 10
+      },
+      "component_sizes": [
+        5,
+        5,
+        5,
+        10
+      ],
+      "components_are_cliques": true,
+      "centralizer_index_two": false
+    }
+  ],
+  "order_four_classification": {
+    "additive_group": "F2^2",
+    "bilinear_multiplications": 256,
+    "associative_multiplications": 28,
+    "noncommutative_multiplications": 6,
+    "noncommutative_isomorphism_classes": 2,
+    "models": [
+      "R4",
+      "R4-opposite"
+    ]
+  },
+  "uniform_enlargement_inequality_cases": 24,
+  "scope": "Finite cases verify the displayed spectra and examples; the universal statements have written proofs in note.pdf."
+}
